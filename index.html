@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Настройки профиля</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <aside class="sidebar">
+      <ul>
+        <li class="nav-item">
+          <div class="nav-link">
+            <svg viewBox="0 0 24 24">
+              <path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/>
+            </svg>
+            Главная
+          </div>
+        </li>
+        <li class="nav-item">
+          <div class="nav-link">
+            <svg viewBox="0 0 24 24">
+              <path d="M19.64 11.37l-7.46-9.08c-.4-.5-.97-.63-1.5-.33L7.05 4 2 9.3l6.28 7.1c.5.57.7 1.29.33 1.9L10.3 19.64c-.39.47-1.02.7-1.61.7s-1.22-.23-1.61-.7L2 14.7l6.28-7.1c.4-.5.07-1.33-.33-1.9z"/>
+            </svg>
+            Настройки
+          </div>
+        </li>
+        <li class="nav-item">
+          <div class="nav-link">
+            <svg viewBox="0 0 24 24">
+              <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm-2 15l-8-3.4L4 19V6l8 3.6 8-3.6v13z"/>
+            </svg>
+            Сообщения
+          </div>
+        </li>
+        <li class="nav-item">
+          <div class="nav-link">
+            <svg viewBox="0 0 24 24">
+              <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
+            </svg>
+            Аккаунт
+          </div>
+        </li>
+      </ul>
+    </aside>
+    <main class="content">
+      <header class="header">
+        <div class="header-left">
+          <h1>Добро пожаловать, Александр</h1>
+          <p>пт, 15 мая 2026</p>
+        </div>
+        <div class="header-right">
+          <input type="text" class="search" placeholder="Поиск...">
+          <div class="notification-icon">
+            <svg viewBox="0 0 24 24">
+              <path d="M12 12c2.67 0 8-1.34 8-4v-2h-16v2c0 2.66 5.33 4 8 4zm0 2c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4z"/>
+            </svg>
+          </div>
+          <div class="user-avatar">
+            <img src="https://avatars.mds.yandex.net/i?id=0270e618c35ff41b252c07ac8af0e5f8_l-5333638-images-thumbs&n=13" alt="Пользователь">
+          </div>
+        </div>
+      </header>
+      <div class="profile-header">
+        <img src="https://avatars.mds.yandex.net/i?id=ab8e0822062b5e7ac4ce6e54a147dd61746ab5d5-8438571-images-thumbs&n=13" alt="Аватар" class="avatar">
+        <div class="profile-info">
+          <h2>Александр Гордеев</h2>
+          <p>Alexandr@gmail.com</p>
+        </div>
+        <button class="btn btn-edit">Редактировать</button>
+      </div>
+      <form class="profile-form">
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="full-name">Полное имя</label>
+            <input type="text" id="full-name" placeholder="Введите ваше имя">
+          </div>
+          <div class="form-group">
+            <label for="gender">Пол</label>
+            <select id="gender">
+              <option>Мужской</option>
+              <option>Женский</option>
+              <option>Не указывать</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="language">Язык</label>
+            <select id="language">
+              <option>Русский</option>
+              <option>Английский</option>
+              <option>Испанский</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="nickname">Никнейм</label>
+            <input type="text" id="nickname" placeholder="Ваш никнейм">
+          </div>
+          <div class="form-group">
+            <label for="country">Страна</label>
+            <select id="country">
+              <option>Россия</option>
+              <option>США</option>
+              <option>Германия</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="timezone">Часовой пояс</label>
+            <select id="timezone">
+              <option>UTC+3 (Москва)</option>
+              <option>UTC-5 (Нью‑Йорк)</option>
+              <option>UTC+1 (Берлин)</option>
+            </select>
+          </div>
+        </div>
+        <div class="email-section">
+  <h3>Мои email‑адреса</h3>
+  <div class="email-item">
+    <svg viewBox="0 0 24 24">
+      <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm-2 15l-8-3.4L4 19V6l8 3.6 8-3.6v13z"/>
+    </svg>
+    <p>Alexandr@gmail.com</p>
+    <span>Основной, добавлен 1 месяц назад</span>
+    <div class="email-actions">
+      <button class="btn btn-small btn-secondary">Сделать основным</button>
+      <button class="btn btn-small btn-danger">Удалить</button>
+    </div>
+  </div>
+  <button class="btn btn-add">
+    <svg viewBox="0 0 24 24" width="16" height="16">
+      <path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z"/>
+    </svg>
+    Добавить email‑адрес
+  </button>
+</div>
+<div class="form-actions">
+  <button type="submit" class="btn btn-primary">Сохранить изменения</button>
+  <button type="button" class="btn btn-secondary">Отменить</button>
+</div>
+</form>
+</main>
+</div>
+</body>
+</html>
